@@ -1,0 +1,12 @@
+[package]
+name = "sandstorm-release-verifier"
+version = "0.1.0"
+edition = "2024"
+description = "Verify Sandstorm release signatures"
+license = "MIT or Apache-2.0"
+readme = "README.md"
+authors = ["Troy J. Farrell <troy@entheossoft.com>"]
+
+[dependencies]
+pgp = "0.22.1"
+thiserror = "2.0.21"
